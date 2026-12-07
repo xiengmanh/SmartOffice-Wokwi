@@ -1,0 +1,7 @@
+.pio/
+include/secrets.h
+artifacts/**/*.local.*
+
+# Build logs and local test artifacts
+*.log
+artifacts/

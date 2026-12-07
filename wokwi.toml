@@ -1,0 +1,8 @@
+# Wokwi for VS Code: F1 → "Wokwi: Start Simulator". Cần biên dịch trước (pio run).
+# ESP32 mô phỏng tới MQTT Broker trên máy này qua gateway đóng gói trong extension, hostname host.wokwi.internal.
+[wokwi]
+version = 1
+firmware = '.pio/build/esp32dev/firmware.bin'
+elf = '.pio/build/esp32dev/firmware.elf'
+# Serial Monitor qua TCP (RFC2217, chỉ máy này): dùng cho kiểm thử tự động (gửi phím s/d/f, đọc log).
+rfc2217ServerPort = 4000

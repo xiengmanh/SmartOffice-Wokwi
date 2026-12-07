@@ -1,0 +1,6 @@
+MQTT@2.5.2
+ArduinoJson@7.2.0
+DHT sensor library@1.4.6
+Adafruit Unified Sensor@1.1.14
+Adafruit SSD1306@2.5.13
+Adafruit GFX Library@1.12.1
